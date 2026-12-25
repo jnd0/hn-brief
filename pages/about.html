@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About | HN-Brief</title>
     <meta name="description"
-        content="About HN-Brief - an AI-powered daily summary of Hacker News. Learn about the tech stack and how it works.">
+        content="About HN-Brief - an archive of AI-powered daily summaries of Hacker News. Learn about the tech stack and how it worked.">
     <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://hn-brief.com/pages/about.html">
+    <link rel="canonical" href="https://hn-brief.jnd0.dev/pages/about.html">
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <meta name="theme-color" content="#FF6600">
     <link rel="stylesheet" href="/assets/style.css">
@@ -38,13 +38,14 @@
         <main class="container info-page">
             <h1>About HN-Brief</h1>
 
-            <p>HN-Brief is a daily AI-powered summary of <a href="https://news.ycombinator.com">Hacker News</a>. It's
-                designed for tech professionals who want to stay informed without spending hours scrolling.</p>
+            <p>HN-Brief was a daily AI-powered summary of <a href="https://news.ycombinator.com">Hacker News</a>. It was
+                designed for tech professionals who want to stay informed without spending hours scrolling. Summaries ran until 16 July 2026,
+                and the site is now kept as an archive.</p>
 
-            <h2>How It Works</h2>
-            <p>A Cloudflare Worker runs every 2 hours, fetching top stories from HN's Algolia API. Each story and its
-                comments are analyzed by an LLM to produce concise summaries. The results are committed to GitHub, which
-                triggers a static site rebuild.</p>
+            <h2>How It Worked</h2>
+            <p>A Cloudflare Worker ran every few hours, fetching top stories from HN's Algolia API. Each story and its
+                comments were analyzed by an LLM to produce concise summaries. The results were committed to GitHub, which
+                triggered a static site rebuild.</p>
 
             <h2>Tech Stack</h2>
             <ul>

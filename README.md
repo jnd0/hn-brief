@@ -4,7 +4,9 @@
 
 Too busy to scroll through Hacker News every day? HN-Brief automatically fetches the top 20 stories, summarizes each article and its discussion using AI, and generates a cohesive daily digest all hosted as a simple static site.
 
-🔗 **Live site**: [hn-brief.com](https://hn-brief.com)
+🔗 **Archive**: [hn-brief.jnd0.dev](https://hn-brief.jnd0.dev)
+
+> **Archived:** summaries ran until 16 July 2026 and the scheduled Worker is switched off. The sections below describe how it worked while it was running.
 
 ## How It Works
 

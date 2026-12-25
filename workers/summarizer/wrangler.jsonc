@@ -4,10 +4,7 @@
     "main": "index.ts",
     "compatibility_date": "2025-01-01",
     "triggers": {
-        "crons": [
-            "0 */4 * * *",
-            "20 */4 * * *"
-        ]
+        "crons": [] // Archived: was "0 */4 * * *" and "20 */4 * * *"
     },
     "observability": {
         "enabled": true
