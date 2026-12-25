@@ -213,12 +213,22 @@ body {
 
 /* Going-offline notice */
 .site-notice {
-    margin: 8px 8px 0;
-    padding: 10px 12px;
-    border: 1px solid #FF6600;
-    background-color: #fff;
+    padding: 16px 12px;
+    background-color: #FFE3CC;
+    color: #4A2A12;
     line-height: 1.5;
     text-align: center;
+}
+
+.site-notice-title {
+    margin-bottom: 2px;
+    color: #000;
+    font-size: 12pt;
+    font-weight: bold;
+}
+
+.site-notice time {
+    white-space: nowrap;
 }
 
 /* Main Content Area */
