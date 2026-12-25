@@ -211,6 +211,16 @@ body {
     font-weight: bold;
 }
 
+/* Going-offline notice */
+.site-notice {
+    margin: 8px 8px 0;
+    padding: 10px 12px;
+    border: 1px solid #FF6600;
+    background-color: #fff;
+    line-height: 1.5;
+    text-align: center;
+}
+
 /* Main Content Area */
 .container {
     padding-top: 10px;
